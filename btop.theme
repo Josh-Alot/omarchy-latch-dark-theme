@@ -1,0 +1,64 @@
+# Background
+theme[main_bg]="#1E201F"
+
+# Main text (strong)
+theme[main_fg]="#DEE0DF"
+
+# Titles (clearly lighter)
+theme[title]="#C1C5C3"
+
+# Highlights / shortcuts
+theme[hi_fg]="#CBD0CE"
+
+# Selected process (YOU WILL SEE THIS)
+theme[selected_bg]="#3A3F3C"
+theme[selected_fg]="#DEE0DF"
+
+# Inactive text (still readable)
+theme[inactive_fg]="#7F8582"
+
+# Process misc
+theme[proc_misc]="#C1C5C3"
+
+# Box outlines & dividers (VISIBLE)
+theme[cpu_box]="#5F6562"
+theme[mem_box]="#5F6562"
+theme[net_box]="#5F6562"
+theme[proc_box]="#5F6562"
+theme[div_line]="#454A47"
+
+# Temperature
+theme[temp_start]="#454A47"
+theme[temp_mid]="#7F8582"
+theme[temp_end]="#C1C5C3"
+
+# CPU
+theme[cpu_start]="#454A47"
+theme[cpu_mid]="#7F8582"
+theme[cpu_end]="#C1C5C3"
+
+# Memory
+theme[free_start]="#454A47"
+theme[free_mid]="#5F6562"
+theme[free_end]="#5F6562"
+
+theme[cached_start]="#5F6562"
+theme[cached_mid]="#5F6562"
+theme[cached_end]="#5F6562"
+
+theme[available_start]="#7F8582"
+theme[available_mid]="#7F8582"
+theme[available_end]="#7F8582"
+
+theme[used_start]="#C1C5C3"
+theme[used_mid]="#C1C5C3"
+theme[used_end]="#C1C5C3"
+
+# Network
+theme[download_start]="#454A47"
+theme[download_mid]="#7F8582"
+theme[download_end]="#C1C5C3"
+
+theme[upload_start]="#454A47"
+theme[upload_mid]="#7F8582"
+theme[upload_end]="#C1C5C3"

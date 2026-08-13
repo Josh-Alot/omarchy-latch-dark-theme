@@ -1,0 +1,13 @@
+[color]
+gradient = 1
+gradient_count = 8
+
+# Bottom → top (dark → light)
+gradient_color_1 = '#3A3F3C'
+gradient_color_2 = '#494F4C'
+gradient_color_3 = '#5F6562'
+gradient_color_4 = '#7F8582'
+gradient_color_5 = '#85938C'
+gradient_color_6 = '#C1C5C3'
+gradient_color_7 = '#DEE0DF'
+gradient_color_8 = '#EAEAEA'

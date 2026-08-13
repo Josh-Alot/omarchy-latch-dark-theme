@@ -1,0 +1,55 @@
+@define-color selected-text #85938C;
+@define-color text #EAEAEA;
+@define-color base #1E201F;
+@define-color border #BDC0BF;
+@define-color foreground #EAEAEA;
+@define-color background #1E201F;
+@define-color hover #2A2D2C;
+@define-color selected-box #343836;
+
+/* Search */
+window .search-container,
+window .search {
+  background: alpha(@hover, 0.35);
+  color: @foreground;
+  border: 1px solid alpha(@border, 0.35);
+  border-radius: 10px;
+  padding: 2px 8px;
+  margin-top: 1px;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+/* Main container */
+.box-wrapper {
+  border-radius: 18px;
+  background: @background;
+}
+
+/* Item base */
+child {
+  border-radius: 10px;
+  padding: 2px 6px;
+  transition: background-color 0.18s ease-out,
+              margin 0.18s ease-out;
+}
+
+/* Hover */
+child:hover {
+  background-color: alpha(@hover, 0.25);
+}
+
+/* Selected item */
+child:selected {
+  background-color: alpha(@selected-box, 0.45);
+  transition: background-color 0.22s ease-out;
+}
+
+child:selected .item-box {
+  margin-left: 6px;
+  transition: margin 0.18s ease-out;
+}
+
+child:selected .item-box * {
+  color: @text;
+}
